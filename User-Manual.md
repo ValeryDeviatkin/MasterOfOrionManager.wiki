@@ -1,1 +1,0 @@
-![](file:///C:/Users/Valera%20Deviatkin/Desktop/pic/home.png)
