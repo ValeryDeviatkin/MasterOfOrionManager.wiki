@@ -1,0 +1,6 @@
+![](https://github.com/BAJIEPA9/MasterOfOrionManager/blob/master/wiki/pictures/StartRegion.png)
+![](https://github.com/BAJIEPA9/MasterOfOrionManager/blob/master/wiki/pictures/PreStartRegion.png)
+![](https://github.com/BAJIEPA9/MasterOfOrionManager/blob/master/wiki/pictures/ConfigurationListRegion.png)
+![](https://github.com/BAJIEPA9/MasterOfOrionManager/blob/master/wiki/pictures/ConfigurationRegion_1.png)
+![](https://github.com/BAJIEPA9/MasterOfOrionManager/blob/master/wiki/pictures/ConfigurationRegion_2.png)
+![](https://github.com/BAJIEPA9/MasterOfOrionManager/blob/master/wiki/pictures/PlayingRegion.png)
