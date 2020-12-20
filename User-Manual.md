@@ -3,5 +3,6 @@
 ![](https://github.com/ValeryDeviatkin/MasterOfOrionManager/blob/master/wiki/pictures/ConfigurationListRegion.png)
 ![](https://github.com/ValeryDeviatkin/MasterOfOrionManager/blob/master/wiki/pictures/ConfigurationRegion_1.png)
 ![](https://github.com/ValeryDeviatkin/MasterOfOrionManager/blob/master/wiki/pictures/ConfigurationRegion_2.png)
-![](https://github.com/ValeryDeviatkin/MasterOfOrionManager/blob/master/wiki/pictures/PlayingRegion.png)
+![](https://github.com/ValeryDeviatkin/MasterOfOrionManager/blob/master/wiki/pictures/PlayingRegion_1.png)
+![](https://github.com/ValeryDeviatkin/MasterOfOrionManager/blob/master/wiki/pictures/PlayingRegion_2.png)
 ![](https://github.com/ValeryDeviatkin/MasterOfOrionManager/blob/master/wiki/pictures/ScoreRegion.png)
